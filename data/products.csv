@@ -1,0 +1,21 @@
+product_id,product_name,category,price,skin_types,concerns,ingredients,fragrance_free
+1,Gentle Daily Cleanser,Cleanser,349,normal dry sensitive,dryness glycerin ceramides,glycerin ceramides,True
+2,Salicylic Acid Cleanser,Cleanser,399,oily combination,acne salicylic acid niacinamide,salicylic acid niacinamide,True
+3,Hydrating Face Wash,Cleanser,299,dry normal,dryness hydration glycerin,glycerin hydration,True
+4,Lightweight Gel Moisturizer,Moisturizer,449,oily combination,acne hydration niacinamide,niacinamide glycerin,True
+5,Barrier Repair Cream,Moisturizer,599,dry sensitive,dryness barrier ceramides,ceramides glycerin,True
+6,Daily Hydrating Lotion,Moisturizer,399,normal combination,dryness hydration glycerin,glycerin hydration,True
+7,Niacinamide Serum,Serum,499,oily combination,pigmentation pores niacinamide,niacinamide,True
+8,Vitamin C Serum,Serum,699,normal dry,pigmentation dark_spots vitamin_c,vitamin c,False
+9,Hydrating Hyaluronic Serum,Serum,549,dry normal,dehydration hydration hyaluronic_acid,hyaluronic acid,True
+10,Oil Control Sunscreen,Sunscreen,499,oily combination,sun_protection niacinamide,niacinamide,True
+11,Hydrating Sunscreen SPF 50,Sunscreen,599,dry normal,sun_protection hydration,glycerin hydration,True
+12,Sensitive Skin Sunscreen,Sunscreen,649,sensitive normal,sun_protection sensitive_skin,soothing skincare ingredients,True
+13,Lightweight Moisturizer,Moisturizer,349,oily normal,hydration lightweight,lightweight hydrating ingredients,True
+14,Calming Cleanser,Cleanser,449,sensitive dry,redness dryness soothing,soothing ingredients,True
+15,Exfoliating Serum,Serum,399,oily combination,acne exfoliation salicylic_acid,salicylic acid,True
+16,Daily Sunscreen SPF 50,Sunscreen,399,normal oily combination,sun_protection,sunscreen filters,True
+17,Rich Hydration Cream,Moisturizer,699,dry sensitive,dryness hydration ceramides,ceramides glycerin,True
+18,Brightening Serum,Serum,599,normal combination,dark_spots pigmentation niacinamide,niacinamide,True
+19,Gentle Foaming Cleanser,Cleanser,329,oily combination,cleansing oil_control,cleansing ingredients,True
+20,Daily Barrier Lotion,Moisturizer,499,normal dry sensitive,barrier hydration,barrier supporting ingredients,True
